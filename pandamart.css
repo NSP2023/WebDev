@@ -1,0 +1,199 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    margin: 0;
+    padding: 0;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.logo {
+    width: 180px;
+    height: auto;
+}
+
+.address {
+    font-size: 14px;
+    margin-top: 5px;
+    color: #555;
+}
+
+.login-btn,
+.signup-btn {
+    margin-left: 15px;
+    background-color: rgb(212, 21, 110);
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.signup-btn {
+    background-color: rgb(180, 18, 90);
+}
+
+.hero {
+    background: rgb(212, 21, 110);
+    color: white;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.hero p {
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+
+.search {
+    position: fixed;
+    top: 80px;             
+    left: 50%;
+    transform: translateX(-50%);
+    width: 500px;           
+    display: flex;
+    gap: 10px;
+    background: #fff;
+    padding: 12px;
+    border-radius: 50px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    z-index: 999;
+}
+
+.search input {
+    flex: 1;
+    padding: 12px 18px;
+    border: 1px solid #ccc;
+    border-radius: 40px;
+    font-size: 16px;
+}
+
+.search button {
+    padding: 12px 25px;
+    background-color: rgb(212, 21, 110);
+    color: white;
+    border: none;
+    border-radius: 40px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.search button:hover {
+    background-color: rgb(180, 18, 90);
+}
+
+
+.categories-section {
+    padding: 20px;
+}
+
+.h-grid {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 10px 0;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    width: 160px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+    border: 1px solid #eee;
+}
+
+.card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 12px;
+}
+
+
+.hot-deals h2 {
+    padding-left: 20px;
+}
+
+.products {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 10px 20px;
+}
+
+.product-card {
+    background: white;
+    width: 200px;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+    border: 1px solid #ddd;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.product-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.price-new {
+    font-weight: bold;
+    color: rgb(212, 21, 110);
+}
+
+.price-old {
+    text-decoration: line-through;
+    color: #888;
+    margin-left: 5px;
+}
+
+.cart {
+    position: fixed;
+    right: 20px;
+    top: 120px;
+    width: 300px;
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.cart h3 {
+    color: rgb(212, 21, 110);
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 12px;
+    background: rgb(212, 21, 110);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    margin-top: 10px;
+}
