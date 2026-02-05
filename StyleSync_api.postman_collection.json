@@ -1,0 +1,428 @@
+{
+  "info": {
+    "_postman_id": "1ccd5e7a-de9d-47c4-9000-2d5e998dec0a",
+    "name": "StyleSync_api",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47869796",
+    "_collection_link": "https://go.postman.co/collection/47869796-1ccd5e7a-de9d-47c4-9000-2d5e998dec0a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "add_weather",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"location\": \"dhaka\",\r\n  \"conditions\": \"cold\",\r\n  \"date\": \"2026-01-25\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3001/api/weather",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "weather"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createUser",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "john doe",
+              "type": "text",
+              "uuid": "e54dba61-4556-4d35-8b4a-3fee328cb4bd"
+            },
+            {
+              "key": "location",
+              "value": "dhaka",
+              "type": "text",
+              "uuid": "ef923636-049e-4f30-8164-b3c3dda26924"
+            },
+            {
+              "key": "stylePreferences",
+              "value": "minimalist",
+              "type": "text",
+              "uuid": "b2dc133f-0190-4e06-b810-3bc2952344ac"
+            },
+            {
+              "key": "profilePicture",
+              "type": "file",
+              "uuid": "89ff8936-458c-4d60-9390-8126d28ccc0e",
+              "src": "postman-cloud:///1f0f935c-382a-4f70-9742-ac2a1d0c443d"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3001/api/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addAccessories",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "Leather Scarf",
+              "type": "text",
+              "uuid": "5160b7d5-26c6-4793-a9f9-4d37631ad6d2"
+            },
+            {
+              "key": "type",
+              "value": "jewelery",
+              "type": "text",
+              "uuid": "678f049d-8538-4b84-8306-ec662fa1f4c9"
+            },
+            {
+              "key": "color",
+              "value": "black",
+              "type": "text",
+              "uuid": "1bcabbeb-e383-44b1-8d8f-61f163e7d6e6"
+            },
+            {
+              "key": "compatibleWith",
+              "value": "top",
+              "type": "text",
+              "uuid": "a3537414-eb91-4ebb-9f55-4a5ee9752ab5"
+            },
+            {
+              "key": "image",
+              "type": "file",
+              "uuid": "865e605b-3cad-420d-adf6-f8a991696c08",
+              "src": "postman-cloud:///1f0f9ac3-6b66-46a0-aa6e-a082cd69ff56"
+            },
+            {
+              "key": "wearCount",
+              "value": "7",
+              "type": "text",
+              "uuid": "b2b2ddc8-2003-4941-b6d9-109139ba63ee"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3001/api/accessories",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "accessories"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GenerateOutfit",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"location\": \"dhaka\",\r\n  \"occasion\": \"casual\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3001/api/outfits/generate",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "outfits",
+            "generate"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getAlloutfit",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3001/api/outfits",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "outfits"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getOutfitbyId",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3001/api/outfits/6975ebb93833b06dcee0cdb0",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "outfits",
+            "6975ebb93833b06dcee0cdb0"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "modifyOutfitbyid",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Cold Casual Outfit v2\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3001/api/outfits/6975ebb93833b06dcee0cdb0",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "outfits",
+            "6975ebb93833b06dcee0cdb0"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "wardrobeAnalyticsOutfits",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3001/api/outfits/analytics",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "outfits",
+            "analytics"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "AddOutfit",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "Cold Casual",
+              "type": "text",
+              "uuid": "55013c59-6008-448b-8dd2-a296db48f312"
+            },
+            {
+              "key": "clothingItems[]",
+              "value": "6975458a6a20c10b47c3749c",
+              "type": "text",
+              "uuid": "16628425-8ab2-4f77-9fb2-730dd1de08b3"
+            },
+            {
+              "key": "clothingItems[]",
+              "value": "6975a42a6a20c10b47c3749f",
+              "type": "text",
+              "uuid": "93913605-b866-48d9-b9f0-cd47a7e4d883"
+            },
+            {
+              "key": "clothingItems[]",
+              "value": "6975bb793833b06dcee0cd94",
+              "type": "text",
+              "uuid": "1a908f42-d2bb-4dde-b95d-12969aea7fc8"
+            },
+            {
+              "key": "weatherCondition",
+              "value": "cold",
+              "type": "text",
+              "uuid": "21a17008-3664-41c0-b247-707e9499f668"
+            },
+            {
+              "key": "outfitImages",
+              "type": "file",
+              "uuid": "c043fe34-9a91-4784-b5c8-2fcf8e412f83",
+              "src": "postman-cloud:///1f0fa022-d825-4480-821b-b6e407338e47"
+            },
+            {
+              "key": "outfitImages",
+              "type": "file",
+              "uuid": "33e59dc7-71e7-4b84-aea2-0eadc115e8b9",
+              "src": "postman-cloud:///1f0fa023-fe66-4df0-b044-f8be6fe7467f"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3001/api/outfits",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "outfits"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addCloths",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Old Shirt\",\r\n  \"category\": \"bottom\",\r\n  \"color\": \"blue\",\r\n  \"season\": [\"cold\"],\r\n  \"occasion\": [\"formal\"],\r\n  \"wearCount\": 4,\r\n  \"lastWorn\": \"2024-01-01T00:00:00.000Z\",\r\n  \"status\": \"active\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3001/api/clothes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "clothes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addLaundry",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"items\": [\"6975458a6a20c10b47c3749c\", \"6975a42a6a20c10b47c3749f\"],\r\n  \"status\": \"pending\",\r\n  \"scheduledDate\": \"2026-01-25T10:00:00.000Z\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3001/api/laundry",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "laundry"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateLaundry",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"status\": \"washing\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3001/api/laundry/6976519756928a352661681c",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "laundry",
+            "6976519756928a352661681c"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
